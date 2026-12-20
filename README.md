@@ -6,7 +6,15 @@
 
 [下载预发行版](https://github.com/tkjjc/FlightPanel/releases/tag/v0.1.0-beta.1) · [与 StarBox 的差异](docs/StarBox对照.md) · [验证记录](docs/验证记录.md) · [贡献者、开发环境与模型](CONTRIBUTORS.md)
 
-由 [tkjjc](https://github.com/tkjjc) 发起，OpenAI Codex（GPT-6）协助开发。模型不参与运行。
+## 灵感来源与致谢
+
+特别感谢 [Fuyoo-SC](https://github.com/Fuyoo-SC) 和 [StarBox（星盒）](https://github.com/Fuyoo-SC/StarBox) 的贡献者。StarBox 让玩家通过电脑桥接，在横放的手机上查看飞船遥测并手动操作。这一设计是 FlightPanel 的直接灵感来源，也启发了我们对横屏布局和触控操作的设计。
+
+我们还改编了 StarBox 的动作与表情标签，以及网页静态资源缓存逻辑。感谢原作者以 MIT 许可开放这些实现。[查看具体复用范围](CONTRIBUTORS.md#灵感与代码来源) · [原项目许可](licenses/StarBox-MIT.txt)
+
+## 开发与模型
+
+[tkjjc](https://github.com/tkjjc) 发起项目并负责设计评审。OpenAI Codex 使用 **GPT-6** 协助分析源码、编写各端代码、执行测试和准备发布。软件运行时无需 AI 模型或 OpenAI 密钥。[开发分工与环境](CONTRIBUTORS.md#开发模型与分工)
 
 ![电脑端模拟仪表](docs/desktop.png)
 
