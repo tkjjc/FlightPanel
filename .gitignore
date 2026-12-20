@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/build/
+**/.gradle/
+**/node_modules/
+**/local.properties
+**/wwwroot/
+**/*.keystore
+*.pfx
+*.key
+*.jks
+*.user
+*.log
+.env
+dist/
+__pycache__/
+.DS_Store

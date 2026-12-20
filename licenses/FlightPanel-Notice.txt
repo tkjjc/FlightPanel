@@ -1,0 +1,19 @@
+FlightPanel 0.1.0 | Unofficial, free, independent fan project
+Not affiliated with, endorsed by or supported by Roberts Space Industries or Cloud Imperium Games.
+For use with Star Citizen only. No official logos, artwork, game binaries, or reference photographs included.
+
+StarBox (SC-MFD) contributors, 2026. MIT, licenses/StarBox-MIT.txt.
+Source https://github.com/Fuyoo-SC/StarBox/tree/a8451a76bdb61b85f06eee9ce2fad603b9e20352
+shared/actions.json adapts CockpitView.java action labels and emotes to JSON.
+apps/web/public/sw.js adapts the StarBox cache strategy with isolated versioned keys and a static asset allowlist.
+
+Star Citizen SDK, Copyright Cloud Imperium Games.
+https://github.com/cig-oss/starcitizen-sdk/tree/sc-5.0.4
+The two .proto files are from commit 6142464dc436238ea2b69ba714de5605272742ea without functional changes.
+Generated C# bindings are compiled into the local bridge. See licenses/RSI-LICENSE.txt and RSI-NOTICE.txt.
+RSI materials retain their separate licence, including the free non-commercial use conditions.
+
+React, React DOM and scheduler are bundled by esbuild. See licenses/.
+Windows uses Microsoft .NET 8, WebView2 SDK, Google.Protobuf and gRPC for .NET.
+The Android host uses Kotlin (Apache-2.0, JetBrains and Kotlin contributors).
+See licenses/grpc-dotnet.txt for the Apache-2.0 text.

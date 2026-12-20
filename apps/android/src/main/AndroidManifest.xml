@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+ <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK"/>
+ <application android:icon="@drawable/icon" android:label="FlightPanel" android:allowBackup="false" android:usesCleartextTraffic="false" android:networkSecurityConfig="@xml/network" android:theme="@android:style/Theme.Material.NoActionBar">
+ <activity android:name=".MainActivity" android:screenOrientation="sensorLandscape" android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize" android:exported="true">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+ </activity></application></manifest>

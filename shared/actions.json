@@ -1,0 +1,722 @@
+{
+  "v_toggle_landing_system": [
+    "起落架",
+    "GEAR",
+    "flight"
+  ],
+  "v_deploy_landing_system": [
+    "放下起落架",
+    "GEAR DOWN",
+    "flight"
+  ],
+  "v_retract_landing_system": [
+    "收起起落架",
+    "GEAR UP",
+    "flight"
+  ],
+  "v_vtol_toggle": [
+    "垂直起降",
+    "VTOL",
+    "flight"
+  ],
+  "v_vtol_on": [
+    "垂直起降开",
+    "VTOL ON",
+    "flight"
+  ],
+  "v_vtol_off": [
+    "垂直起降关",
+    "VTOL OFF",
+    "flight"
+  ],
+  "v_transform_cycle": [
+    "机翼变形",
+    "WING",
+    "flight"
+  ],
+  "v_transform_deploy": [
+    "机翼展开",
+    "WING DEPLOY",
+    "flight"
+  ],
+  "v_transform_retract": [
+    "机翼收起",
+    "WING RETRACT",
+    "flight"
+  ],
+  "v_ifcs_vector_decoupling_toggle": [
+    "耦合",
+    "COUPLED",
+    "flight"
+  ],
+  "v_ifcs_vector_decoupling_on": [
+    "耦合开",
+    "COUPLE ON",
+    "flight"
+  ],
+  "v_ifcs_vector_decoupling_off": [
+    "解耦",
+    "COUPLE OFF",
+    "flight"
+  ],
+  "v_ifcs_speed_limiter_toggle": [
+    "限速",
+    "SPEED LIMIT",
+    "flight"
+  ],
+  "v_ifcs_toggle_gforce_safety": [
+    "G 安全",
+    "G-SAFE",
+    "flight"
+  ],
+  "v_ifcs_toggle_esp": [
+    "ESP",
+    "ESP",
+    "flight"
+  ],
+  "v_ifcs_stability_toggle": [
+    "稳定辅助",
+    "STABILITY",
+    "flight"
+  ],
+  "v_ifcs_command_toggle": [
+    "指令辅助",
+    "COMMAND",
+    "flight"
+  ],
+  "v_ifcs_core_toggle": [
+    "核心辅助",
+    "CORE",
+    "flight"
+  ],
+  "v_ifcs_gravity_compensation_toggle": [
+    "重力补偿",
+    "GRAV COMP",
+    "flight"
+  ],
+  "v_ifcs_proximity_assist_toggle": [
+    "接近辅助",
+    "PROX ASSIST",
+    "flight"
+  ],
+  "v_ifcs_wind_compensation_toggle": [
+    "风补偿",
+    "WIND COMP",
+    "flight"
+  ],
+  "v_ifcs_reset_gmeter_max": [
+    "重置 G 峰值",
+    "RESET G",
+    "flight"
+  ],
+  "v_ifcs_throttle_swap_mode": [
+    "油门交换",
+    "THROTTLE SWAP",
+    "flight"
+  ],
+  "v_master_mode_cycle": [
+    "主模式循环",
+    "MASTER CYCLE",
+    "flight"
+  ],
+  "v_master_mode_set_nav": [
+    "导航模式",
+    "NAV MODE",
+    "flight"
+  ],
+  "v_master_mode_set_scm": [
+    "战斗模式",
+    "SCM MODE",
+    "flight"
+  ],
+  "v_atc_request": [
+    "申请降落/起飞",
+    "ATC REQUEST",
+    "flight"
+  ],
+  "v_atc_loading_area_request": [
+    "申请装卸区",
+    "LOADING AREA",
+    "flight"
+  ],
+  "v_toggle_docking_request": [
+    "停靠请求",
+    "DOCKING",
+    "flight"
+  ],
+  "v_flight_advanced_hud_toggle": [
+    "高级 HUD",
+    "ADV HUD",
+    "flight"
+  ],
+  "v_lights": [
+    "船灯",
+    "LIGHTS",
+    "flight"
+  ],
+  "v_lights_on": [
+    "船灯开",
+    "LIGHTS ON",
+    "flight"
+  ],
+  "v_lights_off": [
+    "船灯关",
+    "LIGHTS OFF",
+    "flight"
+  ],
+  "v_light_amplification_toggle": [
+    "夜视",
+    "NIGHT VISION",
+    "flight"
+  ],
+  "v_invoke_ping": [
+    "雷达脉冲",
+    "PING",
+    "flight"
+  ],
+  "v_power_toggle": [
+    "主电源",
+    "POWER",
+    "power"
+  ],
+  "v_power_toggle_weapons": [
+    "武器电源",
+    "WEAPONS",
+    "power"
+  ],
+  "v_power_toggle_thrusters": [
+    "推进电源",
+    "THRUSTERS",
+    "power"
+  ],
+  "v_power_toggle_shields": [
+    "护盾电源",
+    "SHIELDS",
+    "power"
+  ],
+  "v_power_set_on": [
+    "全部开启",
+    "ALL ON",
+    "power"
+  ],
+  "v_power_set_off": [
+    "全部关闭",
+    "ALL OFF",
+    "power"
+  ],
+  "v_power_set_weapons_on": [
+    "武器全开",
+    "WEAPONS ON",
+    "power"
+  ],
+  "v_power_set_weapons_off": [
+    "武器全关",
+    "WEAPONS OFF",
+    "power"
+  ],
+  "v_power_set_thrusters_on": [
+    "推进全开",
+    "THRUSTERS ON",
+    "power"
+  ],
+  "v_power_set_thrusters_off": [
+    "推进全关",
+    "THRUSTERS OFF",
+    "power"
+  ],
+  "v_power_set_shields_on": [
+    "护盾全开",
+    "SHIELDS ON",
+    "power"
+  ],
+  "v_power_set_shields_off": [
+    "护盾全关",
+    "SHIELDS OFF",
+    "power"
+  ],
+  "v_power_toggle_lifesupport": [
+    "维生电源",
+    "LIFE SUPPORT",
+    "power"
+  ],
+  "v_power_set_lifesupport_on": [
+    "维生开启",
+    "LIFE SUPPORT ON",
+    "power"
+  ],
+  "v_power_set_lifesupport_off": [
+    "维生关闭",
+    "LIFE SUPPORT OFF",
+    "power"
+  ],
+  "v_power_toggle_coolers": [
+    "冷却电源",
+    "COOLERS",
+    "power"
+  ],
+  "v_power_set_coolers_on": [
+    "冷却开启",
+    "COOLERS ON",
+    "power"
+  ],
+  "v_power_set_coolers_off": [
+    "冷却关闭",
+    "COOLERS OFF",
+    "power"
+  ],
+  "v_flightready": [
+    "起飞就绪",
+    "FLIGHT READY",
+    "power"
+  ],
+  "v_self_destruct": [
+    "自毁 · 长按",
+    "SELF DESTRUCT · HOLD",
+    "power"
+  ],
+  "v_emergency_exit": [
+    "紧急离机",
+    "EMERGENCY EXIT",
+    "power"
+  ],
+  "v_eject": [
+    "弹射",
+    "EJECT · 长按",
+    "power"
+  ],
+  "v_open_all_doors": [
+    "舱门全开",
+    "OPEN DOORS",
+    "doors"
+  ],
+  "v_close_all_doors": [
+    "舱门全关",
+    "CLOSE DOORS",
+    "doors"
+  ],
+  "v_lock_all_doors": [
+    "全部上锁",
+    "LOCK",
+    "doors"
+  ],
+  "v_unlock_all_doors": [
+    "全部解锁",
+    "UNLOCK",
+    "doors"
+  ],
+  "v_toggle_all_doors": [
+    "切换舱门",
+    "TOGGLE DOORS",
+    "doors"
+  ],
+  "v_toggle_all_doorlocks": [
+    "切换门锁",
+    "TOGGLE LOCKS",
+    "doors"
+  ],
+  "v_lock_all_ports": [
+    "端口全锁",
+    "LOCK PORTS",
+    "doors"
+  ],
+  "v_unlock_all_ports": [
+    "端口全解",
+    "UNLOCK PORTS",
+    "doors"
+  ],
+  "v_toggle_all_portlocks": [
+    "切换端口锁",
+    "TOGGLE PORTS",
+    "doors"
+  ],
+  "v_operator_mode_cycle_forward": [
+    "工作模式循环",
+    "MODE CYCLE",
+    "seat"
+  ],
+  "v_operator_mode_cycle_back": [
+    "工作模式后退",
+    "MODE BACK",
+    "seat"
+  ],
+  "v_set_flight_mode": [
+    "飞行模式",
+    "FLIGHT MODE",
+    "seat"
+  ],
+  "v_set_guns_mode": [
+    "炮术模式",
+    "GUNS MODE",
+    "seat"
+  ],
+  "v_set_mining_mode": [
+    "采矿模式",
+    "MINING MODE",
+    "seat"
+  ],
+  "v_set_salvage_mode": [
+    "打捞模式",
+    "SALVAGE MODE",
+    "seat"
+  ],
+  "v_set_scan_mode": [
+    "扫描模式",
+    "SCAN MODE",
+    "seat"
+  ],
+  "v_set_refuel_mode": [
+    "加油模式",
+    "REFUEL MODE",
+    "seat"
+  ],
+  "v_set_quantum_mode": [
+    "量子导航",
+    "QUANTUM MODE",
+    "seat"
+  ],
+  "v_weapon_pip_toggle_lead_lag": [
+    "预瞄提前/滞后",
+    "LEAD / LAG",
+    "weapons"
+  ],
+  "v_weapon_pip_set_lead": [
+    "预瞄提前",
+    "LEAD",
+    "weapons"
+  ],
+  "v_weapon_pip_set_lag": [
+    "预瞄滞后",
+    "LAG",
+    "weapons"
+  ],
+  "v_weapon_pip_prec_line_toggle": [
+    "预判线",
+    "PRECISION LINE",
+    "weapons"
+  ],
+  "v_weapon_ui_scale_toggle": [
+    "准心放大",
+    "MAGNIFY UI",
+    "weapons"
+  ],
+  "v_weapon_staggered_fire_toggle": [
+    "交错开火",
+    "STAGGERED FIRE",
+    "weapons"
+  ],
+  "v_weapon_pip_combination_type_toggle": [
+    "准星组合",
+    "SINGLE PIP",
+    "weapons"
+  ],
+  "v_weapon_pip_fade_toggle": [
+    "准心淡出",
+    "FADING PIPS",
+    "weapons"
+  ],
+  "v_weapon_gimbals_state_toggle": [
+    "云台锁定",
+    "GIMBAL LOCK",
+    "weapons"
+  ],
+  "v_target_hail": [
+    "目标通讯",
+    "HAIL",
+    "weapons"
+  ],
+  "v_toggle_qdrive_engagement": [
+    "量子引擎",
+    "Q-DRIVE",
+    "quantum"
+  ],
+  "v_toggle_mining_laser_type": [
+    "采矿激光类型",
+    "LASER TYPE",
+    "mining"
+  ],
+  "v_mining_use_consumable1": [
+    "消耗品 1",
+    "CONSUMABLE 1",
+    "mining"
+  ],
+  "v_mining_use_consumable2": [
+    "消耗品 2",
+    "CONSUMABLE 2",
+    "mining"
+  ],
+  "v_mining_use_consumable3": [
+    "消耗品 3",
+    "CONSUMABLE 3",
+    "mining"
+  ],
+  "v_mining_use_permanent_modifier": [
+    "永久改装",
+    "PERMANENT MOD",
+    "mining"
+  ],
+  "v_jettison_volatile_cargo": [
+    "抛卸挥发货物",
+    "JETTISON CARGO",
+    "mining"
+  ],
+  "v_salvage_toggle_gimbal_mode": [
+    "打捞云台模式",
+    "GIMBAL MODE",
+    "salvage"
+  ],
+  "v_salvage_reset_gimbal": [
+    "重置云台",
+    "RESET GIMBAL",
+    "salvage"
+  ],
+  "v_salvage_increase_beam_spacing": [
+    "束间距 +",
+    "BEAM SPACING +",
+    "salvage"
+  ],
+  "v_salvage_decrease_beam_spacing": [
+    "束间距 −",
+    "BEAM SPACING −",
+    "salvage"
+  ],
+  "v_salvage_toggle_beam_spacing_axis": [
+    "束间距轴向",
+    "SPACING AXIS",
+    "salvage"
+  ],
+  "v_salvage_focus_all_heads": [
+    "聚焦全部",
+    "FOCUS ALL",
+    "salvage"
+  ],
+  "v_salvage_focus_left": [
+    "聚焦左侧",
+    "FOCUS LEFT",
+    "salvage"
+  ],
+  "v_salvage_focus_right": [
+    "聚焦右侧",
+    "FOCUS RIGHT",
+    "salvage"
+  ],
+  "v_salvage_focus_fracture": [
+    "聚焦断裂",
+    "FRACTURE",
+    "salvage"
+  ],
+  "v_salvage_focus_disintegrate": [
+    "聚焦分解",
+    "DISINTEGRATE",
+    "salvage"
+  ],
+  "v_salvage_cycle_modifiers_focused": [
+    "改装 · 聚焦",
+    "MOD FOCUSED",
+    "salvage"
+  ],
+  "v_salvage_cycle_modifiers_left": [
+    "改装 · 左",
+    "MOD LEFT",
+    "salvage"
+  ],
+  "v_salvage_cycle_modifiers_right": [
+    "改装 · 右",
+    "MOD RIGHT",
+    "salvage"
+  ],
+  "v_salvage_cycle_modifiers_structural": [
+    "改装 · 结构",
+    "MOD STRUCTURAL",
+    "salvage"
+  ],
+  "v_scanning_trigger_scan": [
+    "触发扫描",
+    "SCAN",
+    "scan"
+  ],
+  "v_inc_scan_focus_level": [
+    "扫描聚焦 +",
+    "FOCUS +",
+    "scan"
+  ],
+  "v_dec_scan_focus_level": [
+    "扫描聚焦 −",
+    "FOCUS −",
+    "scan"
+  ],
+  "v_starmap": [
+    "星图",
+    "STARMAP",
+    "player"
+  ],
+  "emote_agree": [
+    "同意",
+    "AGREE",
+    "emote"
+  ],
+  "emote_angry": [
+    "生气",
+    "ANGRY",
+    "emote"
+  ],
+  "emote_atease": [
+    "稍息",
+    "ATEASE",
+    "emote"
+  ],
+  "emote_attention": [
+    "注意",
+    "ATTENTION",
+    "emote"
+  ],
+  "emote_blah": [
+    "废话",
+    "BLAH",
+    "emote"
+  ],
+  "emote_bored": [
+    "无聊",
+    "BORED",
+    "emote"
+  ],
+  "emote_bow": [
+    "鞠躬",
+    "BOW",
+    "emote"
+  ],
+  "emote_burp": [
+    "打嗝",
+    "BURP",
+    "emote"
+  ],
+  "emote_cheer": [
+    "欢呼",
+    "CHEER",
+    "emote"
+  ],
+  "emote_chicken": [
+    "小鸡",
+    "CHICKEN",
+    "emote"
+  ],
+  "emote_clap": [
+    "鼓掌",
+    "CLAP",
+    "emote"
+  ],
+  "emote_come": [
+    "过来",
+    "COME",
+    "emote"
+  ],
+  "emote_cry": [
+    "哭",
+    "CRY",
+    "emote"
+  ],
+  "emote_dance": [
+    "跳舞",
+    "DANCE",
+    "emote"
+  ],
+  "emote_disagree": [
+    "反对",
+    "DISAGREE",
+    "emote"
+  ],
+  "emote_failure": [
+    "失败",
+    "FAILURE",
+    "emote"
+  ],
+  "emote_flex": [
+    "秀肌肉",
+    "FLEX",
+    "emote"
+  ],
+  "emote_flirt": [
+    "调情",
+    "FLIRT",
+    "emote"
+  ],
+  "emote_gasp": [
+    "倒吸气",
+    "GASP",
+    "emote"
+  ],
+  "emote_gloat": [
+    "得意",
+    "GLOAT",
+    "emote"
+  ],
+  "emote_greet": [
+    "问候",
+    "GREET",
+    "emote"
+  ],
+  "emote_laugh": [
+    "大笑",
+    "LAUGH",
+    "emote"
+  ],
+  "emote_launch": [
+    "发射",
+    "LAUNCH",
+    "emote"
+  ],
+  "emote_point": [
+    "指向",
+    "POINT",
+    "emote"
+  ],
+  "emote_rude": [
+    "无礼",
+    "RUDE",
+    "emote"
+  ],
+  "emote_salute": [
+    "敬礼",
+    "SALUTE",
+    "emote"
+  ],
+  "emote_sit": [
+    "坐",
+    "SIT",
+    "emote"
+  ],
+  "emote_sleep": [
+    "睡觉",
+    "SLEEP",
+    "emote"
+  ],
+  "emote_smell": [
+    "闻",
+    "SMELL",
+    "emote"
+  ],
+  "emote_taunt": [
+    "嘲讽",
+    "TAUNT",
+    "emote"
+  ],
+  "emote_threaten": [
+    "威胁",
+    "THREATEN",
+    "emote"
+  ],
+  "emote_wait": [
+    "等待",
+    "WAIT",
+    "emote"
+  ],
+  "emote_wave": [
+    "挥手",
+    "WAVE",
+    "emote"
+  ],
+  "emote_whistle": [
+    "吹口哨",
+    "WHISTLE",
+    "emote"
+  ]
+}
