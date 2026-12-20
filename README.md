@@ -14,7 +14,7 @@
 
 ## 开发与模型
 
-[tkjjc](https://github.com/tkjjc) 发起项目并负责设计评审。OpenAI Codex 使用 **GPT-6** 协助分析源码、编写各端代码、执行测试和准备发布。软件运行时无需 AI 模型或 OpenAI 密钥。[开发分工与环境](CONTRIBUTORS.md#开发模型与分工)
+[tkjjc](https://github.com/tkjjc) 发起项目并负责设计评审。OpenAI Codex 的主要开发模型为 **GPT-6.3 Astra**，早期两轮使用 **GPT-6.2 Sol**。软件运行时无需 AI 模型或 OpenAI 密钥。[模型记录、开发分工与环境](CONTRIBUTORS.md#开发模型与分工)
 
 ![电脑端模拟仪表](docs/desktop.png)
 

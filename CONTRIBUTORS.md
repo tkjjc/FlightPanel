@@ -3,11 +3,18 @@
 |参与者|贡献|
 |---|---|
 |[tkjjc](https://github.com/tkjjc)|项目发起、功能取舍、视觉与交互评审、发布决策|
-|[OpenAI Codex](https://github.com/codex)（AI 编程助手，GPT-6）|协助源码分析、原型绘制、软件实现、自动化测试、文档和发布准备|
+|[OpenAI Codex](https://github.com/codex)（AI 编程助手）|主要使用 GPT-6.3 Astra，协助源码分析、原型绘制、软件实现、自动化测试、文档和发布准备|
 
 ## 开发模型与分工
 
-本次开发使用 **OpenAI Codex** 编程助手，基础模型为 **GPT-6**。以下为本次开发会话中可以确认的工作范围。
+本项目使用 **OpenAI Codex Desktop**。截至本次核对，主开发会话的模型配置如下。
+
+|阶段|模型|本地会话标识|独立轮次|
+|---|---|---|---:|
+|主要开发阶段|GPT-6.3 Astra|`gpt-6.3-astra`|23|
+|早期阶段|GPT-6.2 Sol|`gpt-6.2-sol`|2|
+
+统计依据为本地 Codex 会话的 `turn_context.model` 字段，按 `turn_id` 去重。前两轮记录为 Sol，随后 23 轮记录为 Astra。Codex 客户端选择器和近期响应日志也显示 Astra。统计仅覆盖核对时的主会话，不包含子代理和图像生成工具。轮次不代表代码贡献比例。
 
 |阶段|具体工作|
 |---|---|
