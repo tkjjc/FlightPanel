@@ -7,7 +7,7 @@ Confirm-Exit
 npm.cmd --prefix apps/web run build
 Confirm-Exit
 foreach ($project in 'services/bridge','apps/windows') {
-    dotnet publish $project -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o dist/FlightPanel
+    dotnet publish $project -c Release -r win-x64 --self-contained true -p:DebugType=None -p:DebugSymbols=false -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o dist/FlightPanel
     Confirm-Exit
 }
 foreach ($file in 'LICENSE','NOTICE','README.md','CONTRIBUTORS.md','SECURITY.md','install.ps1'){Copy-Item -LiteralPath $file -Destination dist/FlightPanel}
@@ -33,3 +33,4 @@ try {
  tar.exe -a -cf ../FlightPanel-Windows-x64.zip FlightDesk.exe FlightPanel.exe actions.json wwwroot licenses LICENSE NOTICE README.md CONTRIBUTORS.md SECURITY.md install.ps1 docs
  Confirm-Exit
 }finally{Pop-Location}
+
